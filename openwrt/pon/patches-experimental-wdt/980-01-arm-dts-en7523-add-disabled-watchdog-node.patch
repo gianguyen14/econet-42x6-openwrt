@@ -1,0 +1,46 @@
+From: Gia Nguyen <231934554+gianguyen14@users.noreply.github.com>
+Date: Thu, 31 Dec 2026 21:45:00 +0700
+Subject: [PATCH RFC] ARM: dts: airoha: en7523: add disabled watchdog node
+
+Both vGP-42X6V1 and GW040-NS stock firmware dumps describe apb_timer1@1fbf0100
+with reg = <0x1fbf0100 0x40>, matching drivers/watchdog/airoha_wdt.c offsets
+0x00 (TIMER_CTRL bits 5/21/25), 0x2c (LOAD), 0x38 (RELOAD bit 0), and
+bus_clk / 2 tick rate.
+
+Upstream an7581.dtsi and an7583.dtsi mistakenly declare reg size 0x38
+(excluding WDT_RELOAD at 0x38, working only via 4 KiB page rounding); use
+0x40 as in both stock DTs.
+
+Kept status = "disabled" pending silicon verification of:
+  1. EN7523_CLK_BUS rate vs stock GET_SYS_CLK() (default heartbeat=24s
+     overflows max_timeout=15s/17s if bus_clk div=1).
+  2. Reset value of offset 0x34 (stock set_wdogTimer_threshold(), untouched
+     by upstream airoha_wdt.c).
+  3. Whether apb_timer1 stays independent during an APB/AXI/PBUS stall.
+
+Origin: Antigravity offline EN7523 watchdog audit (MODEL-TESTED / SOURCE-VERIFIED)
+License: GPL-2.0-only OR BSD-2-Clause
+Provenance-Note: Experimental RFC; NOT applied to Preview 5; do NOT enable on hardware automatically.
+---
+ arch/arm/boot/dts/airoha/en7523.dtsi | 8 ++++++++
+ 1 file changed, 8 insertions(+)
+
+diff --git a/arch/arm/boot/dts/airoha/en7523.dtsi b/arch/arm/boot/dts/airoha/en7523.dtsi
+index 0000000..0000000 100644
+--- a/arch/arm/boot/dts/airoha/en7523.dtsi
++++ b/arch/arm/boot/dts/airoha/en7523.dtsi
+@@ -127,6 +127,14 @@
+ 		status = "okay";
+ 	};
+ 
++	watchdog: watchdog@1fbf0100 {
++		compatible = "airoha,en7581-wdt";
++		reg = <0x1fbf0100 0x40>;
++		clocks = <&scu EN7523_CLK_BUS>;
++		clock-names = "bus";
++		status = "disabled";
++	};
++
+ 	gpio0: gpio@1fbf0200 {
+ 		compatible = "airoha,en7523-gpio";
+ 		reg = <0x1fbf0204 0x4>,
