@@ -1,0 +1,3017 @@
+{
+  "image_sha256": "6c45790206e1a0eb74bcb9255d95bd9eb92f46e6363a7421010074625532af32",
+  "summary": "24/24",
+  "packets": [
+    {
+      "msg": "SOLICIT",
+      "type": 1,
+      "txid": "c2c4b5",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 18
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 20,
+          "name": "RECONF_ACC",
+          "len": 0
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 3,
+          "name": "IA_NA",
+          "len": 12
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "A0",
+      "dir": "RX",
+      "t": 1798728730.718
+    },
+    {
+      "msg": "ADVERTISE",
+      "type": 2,
+      "txid": "c2c4b5",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 2,
+          "t2": 6,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 20,
+              "vl": 40
+            }
+          ]
+        }
+      ],
+      "phase": "A0",
+      "dir": "TX",
+      "t": 1798728730.718
+    },
+    {
+      "msg": "SOLICIT",
+      "type": 1,
+      "txid": "c2c4b5",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 18
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 20,
+          "name": "RECONF_ACC",
+          "len": 0
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "A0",
+      "dir": "RX",
+      "t": 1798728731.795
+    },
+    {
+      "msg": "ADVERTISE",
+      "type": 2,
+      "txid": "c2c4b5",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 2,
+          "t2": 6,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 20,
+              "vl": 40
+            }
+          ]
+        }
+      ],
+      "phase": "A0",
+      "dir": "TX",
+      "t": 1798728731.795
+    },
+    {
+      "msg": "REQUEST",
+      "type": 3,
+      "txid": "da7c12",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 16
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 20,
+          "name": "RECONF_ACC",
+          "len": 0
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 20,
+              "vl": 40
+            }
+          ]
+        }
+      ],
+      "phase": "A0",
+      "dir": "RX",
+      "t": 1798728731.796
+    },
+    {
+      "msg": "REPLY",
+      "type": 7,
+      "txid": "da7c12",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 2,
+          "t2": 6,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 20,
+              "vl": 40
+            }
+          ]
+        }
+      ],
+      "phase": "A0",
+      "dir": "TX",
+      "t": 1798728731.796
+    },
+    {
+      "msg": "RENEW",
+      "type": 5,
+      "txid": "6f5002",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 16
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "A0",
+      "dir": "RX",
+      "t": 1798728733.8
+    },
+    {
+      "msg": "REPLY",
+      "type": 7,
+      "txid": "6f5002",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 2,
+          "t2": 6,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 20,
+              "vl": 40
+            }
+          ]
+        }
+      ],
+      "phase": "A0",
+      "dir": "TX",
+      "t": 1798728733.8
+    },
+    {
+      "msg": "RENEW",
+      "type": 5,
+      "txid": "14106c",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 16
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "A0",
+      "dir": "RX",
+      "t": 1798728735.804
+    },
+    {
+      "msg": "REPLY",
+      "type": 7,
+      "txid": "14106c",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 2,
+          "t2": 6,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 20,
+              "vl": 40
+            }
+          ]
+        }
+      ],
+      "phase": "A0",
+      "dir": "TX",
+      "t": 1798728735.804
+    },
+    {
+      "msg": "RELEASE",
+      "type": 8,
+      "txid": "3b40ee",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 16
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "A0",
+      "dir": "RX",
+      "t": 1798728736.548
+    },
+    {
+      "msg": "SOLICIT",
+      "type": 1,
+      "txid": "a3a87a",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 18
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 20,
+          "name": "RECONF_ACC",
+          "len": 0
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 3,
+          "name": "IA_NA",
+          "len": 12
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "A1",
+      "dir": "RX",
+      "t": 1798728738.499
+    },
+    {
+      "msg": "ADVERTISE",
+      "type": 2,
+      "txid": "a3a87a",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 20,
+          "t2": 40,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 60,
+              "vl": 120
+            }
+          ]
+        }
+      ],
+      "phase": "A1",
+      "dir": "TX",
+      "t": 1798728738.499
+    },
+    {
+      "msg": "SOLICIT",
+      "type": 1,
+      "txid": "a3a87a",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 18
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 20,
+          "name": "RECONF_ACC",
+          "len": 0
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "A1",
+      "dir": "RX",
+      "t": 1798728739.53
+    },
+    {
+      "msg": "ADVERTISE",
+      "type": 2,
+      "txid": "a3a87a",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 20,
+          "t2": 40,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 60,
+              "vl": 120
+            }
+          ]
+        }
+      ],
+      "phase": "A1",
+      "dir": "TX",
+      "t": 1798728739.53
+    },
+    {
+      "msg": "REQUEST",
+      "type": 3,
+      "txid": "e15fa9",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 16
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 20,
+          "name": "RECONF_ACC",
+          "len": 0
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 60,
+              "vl": 120
+            }
+          ]
+        }
+      ],
+      "phase": "A1",
+      "dir": "RX",
+      "t": 1798728739.532
+    },
+    {
+      "msg": "REPLY",
+      "type": 7,
+      "txid": "e15fa9",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 20,
+          "t2": 40,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 60,
+              "vl": 120
+            }
+          ]
+        }
+      ],
+      "phase": "A1",
+      "dir": "TX",
+      "t": 1798728739.532
+    },
+    {
+      "msg": "RELEASE",
+      "type": 8,
+      "txid": "1a62cf",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 16
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "A1",
+      "dir": "RX",
+      "t": 1798728749.606
+    },
+    {
+      "msg": "SOLICIT",
+      "type": 1,
+      "txid": "86b501",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 18
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 20,
+          "name": "RECONF_ACC",
+          "len": 0
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 3,
+          "name": "IA_NA",
+          "len": 12
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "B",
+      "dir": "RX",
+      "t": 1798728750.942
+    },
+    {
+      "msg": "ADVERTISE",
+      "type": 2,
+      "txid": "86b501",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 7,
+          "name": "PREF",
+          "len": 1,
+          "pref": 255
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 3,
+          "t2": 8,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 30,
+              "vl": 60
+            }
+          ]
+        }
+      ],
+      "phase": "B",
+      "dir": "TX",
+      "t": 1798728750.942
+    },
+    {
+      "msg": "SOLICIT",
+      "type": 1,
+      "txid": "86b501",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 18
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 20,
+          "name": "RECONF_ACC",
+          "len": 0
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "B",
+      "dir": "RX",
+      "t": 1798728750.943
+    },
+    {
+      "msg": "ADVERTISE",
+      "type": 2,
+      "txid": "86b501",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 7,
+          "name": "PREF",
+          "len": 1,
+          "pref": 255
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 3,
+          "t2": 8,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 30,
+              "vl": 60
+            }
+          ]
+        }
+      ],
+      "phase": "B",
+      "dir": "TX",
+      "t": 1798728750.943
+    },
+    {
+      "msg": "REQUEST",
+      "type": 3,
+      "txid": "df2c3d",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 16
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 20,
+          "name": "RECONF_ACC",
+          "len": 0
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 30,
+              "vl": 60
+            }
+          ]
+        }
+      ],
+      "phase": "B",
+      "dir": "RX",
+      "t": 1798728750.944
+    },
+    {
+      "msg": "REPLY",
+      "type": 7,
+      "txid": "df2c3d",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 3,
+          "t2": 8,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 30,
+              "vl": 60
+            }
+          ]
+        }
+      ],
+      "phase": "B",
+      "dir": "TX",
+      "t": 1798728750.944
+    },
+    {
+      "msg": "RENEW",
+      "type": 5,
+      "txid": "f90c03",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 16
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "B",
+      "dir": "RX",
+      "t": 1798728753.948
+    },
+    {
+      "msg": "REPLY",
+      "type": 7,
+      "txid": "f90c03",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 3,
+          "t2": 8,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 30,
+              "vl": 60
+            }
+          ]
+        }
+      ],
+      "phase": "B",
+      "dir": "TX",
+      "t": 1798728753.948
+    },
+    {
+      "msg": "RENEW",
+      "type": 5,
+      "txid": "9d8505",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 16
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "B",
+      "dir": "RX",
+      "t": 1798728756.953
+    },
+    {
+      "msg": "REPLY",
+      "type": 7,
+      "txid": "9d8505",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 3,
+          "t2": 8,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 30,
+              "vl": 60
+            }
+          ]
+        }
+      ],
+      "phase": "B",
+      "dir": "TX",
+      "t": 1798728756.953
+    },
+    {
+      "msg": "RENEW",
+      "type": 5,
+      "txid": "031e8d",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 16
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "B5",
+      "dir": "RX",
+      "t": 1798728759.956
+    },
+    {
+      "msg": "REBIND",
+      "type": 6,
+      "txid": "3f5bfd",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 16
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "B5",
+      "dir": "RX",
+      "t": 1798728764.959
+    },
+    {
+      "msg": "REPLY",
+      "type": 7,
+      "txid": "3f5bfd",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 3,
+          "t2": 8,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 30,
+              "vl": 60
+            }
+          ]
+        }
+      ],
+      "phase": "B5",
+      "dir": "TX",
+      "t": 1798728764.959
+    },
+    {
+      "msg": "RENEW",
+      "type": 5,
+      "txid": "f0dbb7",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 16
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "C2",
+      "dir": "RX",
+      "t": 1798728765.33
+    },
+    {
+      "msg": "REPLY",
+      "type": 7,
+      "txid": "f0dbb7",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "C2",
+      "dir": "TX",
+      "t": 1798728765.33
+    },
+    {
+      "msg": "RENEW",
+      "type": 5,
+      "txid": "6819af",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 16
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "C2",
+      "dir": "RX",
+      "t": 1798728767.962
+    },
+    {
+      "msg": "REPLY",
+      "type": 7,
+      "txid": "6819af",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "C2",
+      "dir": "TX",
+      "t": 1798728767.962
+    },
+    {
+      "msg": "RELEASE",
+      "type": 8,
+      "txid": "cab40f",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 16
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "C2",
+      "dir": "RX",
+      "t": 1798728768.383
+    },
+    {
+      "msg": "SOLICIT",
+      "type": 1,
+      "txid": "6b8a15",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 18
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 20,
+          "name": "RECONF_ACC",
+          "len": 0
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 3,
+          "name": "IA_NA",
+          "len": 12
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "C1",
+      "dir": "RX",
+      "t": 1798728769.838
+    },
+    {
+      "msg": "ADVERTISE",
+      "type": 2,
+      "txid": "6b8a15",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 7,
+          "name": "PREF",
+          "len": 1,
+          "pref": 255
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 20,
+          "t2": 40,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 60,
+              "vl": 120
+            }
+          ]
+        }
+      ],
+      "phase": "C1",
+      "dir": "TX",
+      "t": 1798728769.839
+    },
+    {
+      "msg": "SOLICIT",
+      "type": 1,
+      "txid": "6b8a15",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 18
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 20,
+          "name": "RECONF_ACC",
+          "len": 0
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "C1",
+      "dir": "RX",
+      "t": 1798728769.839
+    },
+    {
+      "msg": "ADVERTISE",
+      "type": 2,
+      "txid": "6b8a15",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 7,
+          "name": "PREF",
+          "len": 1,
+          "pref": 255
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 20,
+          "t2": 40,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 60,
+              "vl": 120
+            }
+          ]
+        }
+      ],
+      "phase": "C1",
+      "dir": "TX",
+      "t": 1798728769.84
+    },
+    {
+      "msg": "REQUEST",
+      "type": 3,
+      "txid": "096497",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 16
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 20,
+          "name": "RECONF_ACC",
+          "len": 0
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 60,
+              "vl": 120
+            }
+          ]
+        }
+      ],
+      "phase": "C1",
+      "dir": "RX",
+      "t": 1798728769.84
+    },
+    {
+      "msg": "REPLY",
+      "type": 7,
+      "txid": "096497",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001deadbeef0099"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 20,
+          "t2": 40,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 60,
+              "vl": 120
+            }
+          ]
+        }
+      ],
+      "phase": "C1",
+      "dir": "TX",
+      "t": 1798728769.84
+    },
+    {
+      "msg": "REQUEST",
+      "type": 3,
+      "txid": "096497",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 16
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 20,
+          "name": "RECONF_ACC",
+          "len": 0
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 60,
+              "vl": 120
+            }
+          ]
+        }
+      ],
+      "phase": "C1",
+      "dir": "RX",
+      "t": 1798728770.871
+    },
+    {
+      "msg": "REPLY",
+      "type": 7,
+      "txid": "096497",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001deadbeef0099"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 20,
+          "t2": 40,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 60,
+              "vl": 120
+            }
+          ]
+        }
+      ],
+      "phase": "C1",
+      "dir": "TX",
+      "t": 1798728770.872
+    },
+    {
+      "msg": "REQUEST",
+      "type": 3,
+      "txid": "096497",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 16
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 20,
+          "name": "RECONF_ACC",
+          "len": 0
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 60,
+              "vl": 120
+            }
+          ]
+        }
+      ],
+      "phase": "C1",
+      "dir": "RX",
+      "t": 1798728772.985
+    },
+    {
+      "msg": "REPLY",
+      "type": 7,
+      "txid": "096497",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001deadbeef0099"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 20,
+          "t2": 40,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 60,
+              "vl": 120
+            }
+          ]
+        }
+      ],
+      "phase": "C1",
+      "dir": "TX",
+      "t": 1798728772.985
+    },
+    {
+      "msg": "RELEASE",
+      "type": 8,
+      "txid": "0e2cd6",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 16
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 10,
+          "hex": "00030001020000420002"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "1",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "C1",
+      "dir": "RX",
+      "t": 1798728773.437
+    },
+    {
+      "msg": "SOLICIT",
+      "type": 1,
+      "txid": "0368c1",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 18
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 18,
+          "hex": "0004fefc89d191b754e78142ee63b6062364"
+        },
+        {
+          "code": 20,
+          "name": "RECONF_ACC",
+          "len": 0
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 3,
+          "name": "IA_NA",
+          "len": 12
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "ceef151a",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "D-native",
+      "dir": "RX",
+      "t": 1798728834.313
+    },
+    {
+      "msg": "ADVERTISE",
+      "type": 2,
+      "txid": "0368c1",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 18,
+          "hex": "0004fefc89d191b754e78142ee63b6062364"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 7,
+          "name": "PREF",
+          "len": 1,
+          "pref": 255
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "ceef151a",
+          "t1": 4,
+          "t2": 10,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 30,
+              "vl": 60
+            }
+          ]
+        }
+      ],
+      "phase": "D-native",
+      "dir": "TX",
+      "t": 1798728834.313
+    },
+    {
+      "msg": "SOLICIT",
+      "type": 1,
+      "txid": "0368c1",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 18
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 18,
+          "hex": "0004fefc89d191b754e78142ee63b6062364"
+        },
+        {
+          "code": 20,
+          "name": "RECONF_ACC",
+          "len": 0
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "ceef151a",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "D-native",
+      "dir": "RX",
+      "t": 1798728834.318
+    },
+    {
+      "msg": "ADVERTISE",
+      "type": 2,
+      "txid": "0368c1",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 18,
+          "hex": "0004fefc89d191b754e78142ee63b6062364"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 7,
+          "name": "PREF",
+          "len": 1,
+          "pref": 255
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "ceef151a",
+          "t1": 4,
+          "t2": 10,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 30,
+              "vl": 60
+            }
+          ]
+        }
+      ],
+      "phase": "D-native",
+      "dir": "TX",
+      "t": 1798728834.318
+    },
+    {
+      "msg": "REQUEST",
+      "type": 3,
+      "txid": "6afae5",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 16
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 18,
+          "hex": "0004fefc89d191b754e78142ee63b6062364"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 20,
+          "name": "RECONF_ACC",
+          "len": 0
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "ceef151a",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 30,
+              "vl": 60
+            }
+          ]
+        }
+      ],
+      "phase": "D-native",
+      "dir": "RX",
+      "t": 1798728834.324
+    },
+    {
+      "msg": "REPLY",
+      "type": 7,
+      "txid": "6afae5",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 18,
+          "hex": "0004fefc89d191b754e78142ee63b6062364"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "ceef151a",
+          "t1": 4,
+          "t2": 10,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 30,
+              "vl": 60
+            }
+          ]
+        }
+      ],
+      "phase": "D-native",
+      "dir": "TX",
+      "t": 1798728834.324
+    },
+    {
+      "msg": "RENEW",
+      "type": 5,
+      "txid": "d9a6fd",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 16
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 18,
+          "hex": "0004fefc89d191b754e78142ee63b6062364"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "ceef151a",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "D-native",
+      "dir": "RX",
+      "t": 1798728838.33
+    },
+    {
+      "msg": "REPLY",
+      "type": 7,
+      "txid": "d9a6fd",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 18,
+          "hex": "0004fefc89d191b754e78142ee63b6062364"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "ceef151a",
+          "t1": 4,
+          "t2": 10,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 30,
+              "vl": 60
+            }
+          ]
+        }
+      ],
+      "phase": "D-native",
+      "dir": "TX",
+      "t": 1798728838.33
+    },
+    {
+      "msg": "RENEW",
+      "type": 5,
+      "txid": "149932",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 16
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 18,
+          "hex": "0004fefc89d191b754e78142ee63b6062364"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "ceef151a",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "D-native",
+      "dir": "RX",
+      "t": 1798728842.334
+    },
+    {
+      "msg": "REPLY",
+      "type": 7,
+      "txid": "149932",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 18,
+          "hex": "0004fefc89d191b754e78142ee63b6062364"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "ceef151a",
+          "t1": 4,
+          "t2": 10,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 30,
+              "vl": 60
+            }
+          ]
+        }
+      ],
+      "phase": "D-native",
+      "dir": "TX",
+      "t": 1798728842.334
+    },
+    {
+      "msg": "RENEW",
+      "type": 5,
+      "txid": "63daef",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 16
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 18,
+          "hex": "0004fefc89d191b754e78142ee63b6062364"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "ceef151a",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "D-native",
+      "dir": "RX",
+      "t": 1798728846.338
+    },
+    {
+      "msg": "REPLY",
+      "type": 7,
+      "txid": "63daef",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 18,
+          "hex": "0004fefc89d191b754e78142ee63b6062364"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "ceef151a",
+          "t1": 4,
+          "t2": 10,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 30,
+              "vl": 60
+            }
+          ]
+        }
+      ],
+      "phase": "D-native",
+      "dir": "TX",
+      "t": 1798728846.338
+    },
+    {
+      "msg": "RENEW",
+      "type": 5,
+      "txid": "899e04",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 16
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 18,
+          "hex": "0004fefc89d191b754e78142ee63b6062364"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "ceef151a",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "D-rebind",
+      "dir": "RX",
+      "t": 1798728850.341
+    },
+    {
+      "msg": "REBIND",
+      "type": 6,
+      "txid": "cc6e43",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 16
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 18,
+          "hex": "0004fefc89d191b754e78142ee63b6062364"
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "ceef151a",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "D-rebind",
+      "dir": "RX",
+      "t": 1798728856.341
+    },
+    {
+      "msg": "REPLY",
+      "type": 7,
+      "txid": "cc6e43",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 18,
+          "hex": "0004fefc89d191b754e78142ee63b6062364"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "ceef151a",
+          "t1": 4,
+          "t2": 10,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 30,
+              "vl": 60
+            }
+          ]
+        }
+      ],
+      "phase": "D-rebind",
+      "dir": "TX",
+      "t": 1798728856.341
+    },
+    {
+      "msg": "RENEW",
+      "type": 5,
+      "txid": "0d7e4f",
+      "options": [
+        {
+          "code": 8,
+          "name": "ELAPSED",
+          "len": 2
+        },
+        {
+          "code": 6,
+          "name": "ORO",
+          "len": 16
+        },
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 18,
+          "hex": "0004fefc89d191b754e78142ee63b6062364"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 39,
+          "name": "FQDN",
+          "len": 10
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "ceef151a",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "D-withdraw",
+      "dir": "RX",
+      "t": 1798728856.827
+    },
+    {
+      "msg": "REPLY",
+      "type": 7,
+      "txid": "0d7e4f",
+      "options": [
+        {
+          "code": 1,
+          "name": "CLIENTID",
+          "len": 18,
+          "hex": "0004fefc89d191b754e78142ee63b6062364"
+        },
+        {
+          "code": 2,
+          "name": "SERVERID",
+          "len": 10,
+          "hex": "00030001027523aabb01"
+        },
+        {
+          "code": 25,
+          "name": "IA_PD",
+          "len": 41,
+          "iaid": "ceef151a",
+          "t1": 0,
+          "t2": 0,
+          "sub": [
+            {
+              "type": "IA_PREFIX",
+              "prefix": "2001:db8:100::/56",
+              "pl": 0,
+              "vl": 0
+            }
+          ]
+        }
+      ],
+      "phase": "D-withdraw",
+      "dir": "TX",
+      "t": 1798728856.827
+    }
+  ]
+}
